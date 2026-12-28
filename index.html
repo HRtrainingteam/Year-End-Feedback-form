@@ -90,7 +90,7 @@ document.querySelectorAll(".options[data-name]").forEach(group=>{
 });
 const form=document.getElementById("feedbackForm");
 function updateProgress(){
- const total=17; // 3 contact fields + 14 selections + 1 written response
+ const total=18; // 3 contact fields + 14 selections + 1 written response
  let done=0;
  ["name","mobile","email","suggestions"].forEach(id=>{const el=document.getElementById(id);if(el.value.trim()&&el.checkValidity())done++});
  Object.keys(choices).forEach(name=>{if(form.querySelector('input[name="'+name+'"]:checked'))done++});
